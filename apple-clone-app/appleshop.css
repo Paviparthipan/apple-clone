@@ -1,0 +1,161 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.nav {
+    /* position: fixed; */
+    width: 100%;
+
+    backdrop-filter: blur(90px);
+    background-color: #e2e2e2;
+    height: 40px;
+    justify-content: center !important;
+    align-items: center !important;
+    z-index: 999;
+    /* gap: 50px !important; */
+}
+
+.nav ul {
+    list-style: none;
+    display: flex;
+    padding: 10px 0;
+    gap: 45px !important;
+
+
+
+}
+
+.nav ul li {
+    color: white;
+    font-size: 11px;
+    cursor: pointer;
+
+
+}
+
+.nav ul li a {
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+
+}
+
+.submenu {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: #ffffff;
+    padding: 20px 50px;
+    display: block;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    z-index: -1;
+    padding-left: 180px;
+
+}
+
+.submenu>ul {
+    display: inline-block;
+    vertical-align: top;
+    margin-top: 75px;
+    padding-left: 50px;
+
+
+}
+
+.submenu ul p {
+    font-size: 16px;
+    color: rgb(145, 145, 145);
+    margin-bottom: 10px;
+}
+
+.submenu-shop li a {
+    font-size: 27px !important;
+
+}
+
+.submenu li a {
+    font-size: 16px;
+    color: #333;
+    text-decoration: none;
+}
+
+/* Hover effect */
+.nav ul li:hover .submenu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.ap-icon {
+    margin-top: 15px !important;
+
+}
+
+/* offer */
+.offer-carousel {
+    background: #ffffff !important;
+    padding: 30px 0;
+    text-align: center;
+    font-size: 14px;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    filter: invert(1);
+    height: 20px;
+    width: 20px;
+
+}
+
+.alingg {
+    background: #e2e2e2;
+    padding-right: 135px;
+    padding-left: 135px;
+}
+
+.contact {
+    font-weight: bolder;
+    padding-top: 80px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.contact-1 {
+
+    font-weight: lighter !important;
+}
+
+.applelist ul li img {
+    height: 80px;
+    width: 120px;
+
+}
+
+.applelist li {
+
+    list-style: none;
+}
+
+.applelist ul {
+    display: flex;
+    flex-wrap: nowrap;
+    text-wrap: nowrap;
+    padding-top: 9~0px;
+    text-align: center;
+
+    justify-content: space-between;
+}
+
+.applelist li a {
+    text-decoration: none;
+    color: black;
+    line-height: 40px;
+}
